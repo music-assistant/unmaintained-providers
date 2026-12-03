@@ -4,7 +4,7 @@
   "stage": "unmaintained",
   "name": "QQ Music",
   "description": "Stream QQ Music catalog, playlists, lyrics, and personalized recommendations.",
-  "codeowners": ["@music-assistant"],
+  "codeowners": ["@xiasi0"],
   "provides": ["artist", "album", "track", "playlist"],
   "credits": ["[QQMusicApi](https://github.com/L-1124/QQMusicApi)"],
   "requirements": ["qqmusic-api-python==0.8.2"],
