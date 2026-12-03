@@ -183,7 +183,7 @@ source = { git = "https://github.com/music-assistant/aiolibdatachannel?rev=feat%
 
 [[package]]
 name = "aiosendspin"
-version = "11.0.0"
+version = "12.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -194,9 +194,9 @@ dependencies = [
     { name = "orjson" },
     { name = "zeroconf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/64/78/9e80d84b23db751814812fbcac538322ba94ef0f1b43dd184993c5ffcc1d/aiosendspin-11.0.0.tar.gz", hash = "sha256:bcc9c994cb426f260547eefab35fa5736d965fa7125caa97337299887422e0db", size = 367707, upload-time = "2026-11-23T18:21:05.073Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/22/ae67d49a9fb522bd85b65b5ebef4dfb917f88beec14e5c5e65d22be532fa/aiosendspin-12.1.0.tar.gz", hash = "sha256:d1e74561cb3bee6f07ea0868f0a1203e82f04c988a37a373cc9d1c7e7af84b44", size = 362019, upload-time = "2026-12-02T19:23:57.83Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/42/91/bfffa1deb0104d80dfc97dd1d58da032627f48f9ca8a798d7d3a9c63e2d5/aiosendspin-11.0.0-py3-none-any.whl", hash = "sha256:a2cf7a5a659bdcff1395d97ba69ab1082bc750173f90804967e56bae2dcecf96", size = 375234, upload-time = "2026-11-23T18:21:03.838Z" },
+    { url = "https://files.pythonhosted.org/packages/44/7b/0838cdbe10b9b1a337129d1e62f6002ddf84d441c6fda5dd3ad6edd113a7/aiosendspin-12.1.0-py3-none-any.whl", hash = "sha256:74db9a6e22a326ee3768585a74ea97d49750b417ac33d0f7459ca7f71c46362a", size = 366290, upload-time = "2026-12-02T19:23:55.988Z" },
 ]
 
 [package.optional-dependencies]
@@ -1501,7 +1501,7 @@ wheels = [
 [[package]]
 name = "music-assistant"
 version = "0.0.0"
-source = { git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026112703#53e80354415844f5cefe0f2383b7361aca9ef149" }
+source = { git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026120303#b453d4e90c86a236b9d9e5bb3d0620fcba99b3d6" }
 dependencies = [
     { name = "aiodns" },
     { name = "aiofiles" },
@@ -1548,24 +1548,24 @@ dependencies = [
 
 [[package]]
 name = "music-assistant-frontend"
-version = "2.17.383"
-source = { url = "https://github.com/music-assistant/frontend/releases/download/2.17.383/music_assistant_frontend-2.17.383-py3-none-any.whl" }
+version = "2.17.388"
+source = { url = "https://github.com/music-assistant/frontend/releases/download/2.17.388/music_assistant_frontend-2.17.388-py3-none-any.whl" }
 wheels = [
-    { url = "https://github.com/music-assistant/frontend/releases/download/2.17.383/music_assistant_frontend-2.17.383-py3-none-any.whl", hash = "sha256:1b0390f4e27bcd4d0c025e6948ed8ca19bc1d35362c9114dac743efad09e7d60" },
+    { url = "https://github.com/music-assistant/frontend/releases/download/2.17.388/music_assistant_frontend-2.17.388-py3-none-any.whl", hash = "sha256:6150cdcf9aa78a0d6ba75f1a4cb3f9bb90ea29557a395103c9eca6f70cc5f009" },
 ]
 
 [[package]]
 name = "music-assistant-models"
-version = "1.1.253"
+version = "1.1.257"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyascii" },
     { name = "mashumaro" },
     { name = "orjson" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5a/5a/d6c98970bbb7768a8cfe6dd81d3319f6a3385078afd9b9934dbfff827af9/music_assistant_models-1.1.253.tar.gz", hash = "sha256:d8ba49b61057b9a0e0f0f9a4b90ef9bcc6163b1931b7ae823dbf186114e9183f", size = 127073, upload-time = "2026-11-27T02:14:06.063Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/53/de/f52bb74ee4e01e80ec6006f7b0aa67bb76fc335cce29d8dd32de40b39742/music_assistant_models-1.1.257.tar.gz", hash = "sha256:3eb76bcf1fc1dd056551e7a3ddfd89c4da1dfdbc925db6ff4a6fe329fbed4e83", size = 129300, upload-time = "2026-12-02T20:58:18.319Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/59/39/aa8b3a20c5bcf881be63a6a895d6f51dfd61fc4277e3463108f7cdeb972b/music_assistant_models-1.1.253-py3-none-any.whl", hash = "sha256:329c2c83dca2cb88934b5a26ecf02d91eae72289864289b922732ac0c38b252e", size = 93378, upload-time = "2026-11-27T02:14:04.997Z" },
+    { url = "https://files.pythonhosted.org/packages/29/dd/6393df838652717a05cfb1181ba49faa3526f2616de009973c191a249467/music_assistant_models-1.1.257-py3-none-any.whl", hash = "sha256:fbef55d5adba5a72ee073d52d313362656f28bf153826125fda96ac3f92e6d30", size = 93703, upload-time = "2026-12-02T20:58:17.029Z" },
 ]
 
 [[package]]
@@ -2797,10 +2797,10 @@ sendspin = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "aiosendspin", extras = ["server"], specifier = "==11.0.0" },
+    { name = "aiosendspin", extras = ["server"], specifier = "==12.1.0" },
     { name = "av", specifier = "==19.0.2" },
     { name = "codespell", specifier = "==2.4.3" },
-    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026112703" },
+    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026120303" },
     { name = "mypy", specifier = "==2.3.0" },
     { name = "pre-commit", specifier = "==4.6.2" },
     { name = "pytest", specifier = "==9.1.1" },
@@ -2812,7 +2812,7 @@ dev = [
 ]
 providers = [{ name = "qqmusic-api-python", specifier = "==0.8.2" }]
 sendspin = [
-    { name = "aiosendspin", extras = ["server"], specifier = "==11.0.0" },
+    { name = "aiosendspin", extras = ["server"], specifier = "==12.1.0" },
     { name = "av", specifier = "==19.0.2" },
     { name = "soxr", specifier = "==1.1.0" },
 ]
@@ -2833,7 +2833,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "h11" },
     { name = "jh2" },
-    { name = "qh3", marker = "(platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'i686' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 's390x' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'x86' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'i686' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 's390x' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'x86' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'i686' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 's390x' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'x86' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'win32')" },
+    { name = "qh3", marker = "((platform_machine == 'AMD64' and platform_python_implementation == 'CPython') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython') or (platform_machine == 'i686' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython') or (platform_machine == 's390x' and platform_python_implementation == 'CPython') or (platform_machine == 'x86' and platform_python_implementation == 'CPython') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython')) and (sys_platform == 'darwin' or sys_platform == 'linux' or sys_platform == 'win32') or platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and (sys_platform == 'linux' or sys_platform == 'win32')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/fd/30/cf3f81c6c160275c8c0205fd241ff099b5ff2c95cf0463dbde00f9438fad/urllib3_future-2.25.907.tar.gz", hash = "sha256:bbfd8540fc8350200fb7f96441fc53b6209adbd7ce87498744492dc3174fb662", size = 1708257, upload-time = "2026-11-19T09:46:02.591Z" }
 wheels = [
