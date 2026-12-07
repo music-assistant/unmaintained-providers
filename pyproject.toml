@@ -10,7 +10,7 @@ dependencies = []
 dev = [
   # the server version these providers are developed against: a release tag or a commit after the
   # @; scripts/server_pin.py moves it to a release, with the sendspin group below
-  "music-assistant @ git+https://github.com/music-assistant/server@2.11.0.dev2026120603",
+  "music-assistant @ git+https://github.com/music-assistant/server@2.11.0.dev2026120703",
   {include-group = "sendspin"},
   {include-group = "providers"},
   "codespell==2.4.3",
