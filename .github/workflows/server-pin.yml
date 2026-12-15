@@ -82,7 +82,10 @@ jobs:
         run: |
           uv sync --locked
           uv run mypy
-          uv run pytest
+          # with no provider there are no tests, which pytest counts as a failure
+          if compgen -G 'providers/*/manifest.json' > /dev/null; then
+            uv run pytest
+          fi
 
   push:
     name: Push the move

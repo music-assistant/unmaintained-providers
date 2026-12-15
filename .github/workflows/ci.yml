@@ -36,17 +36,38 @@ jobs:
           persist-credentials: false
       - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
       - run: uv sync --locked
-      - run: uv run pytest
+      - run: |
+          # with no provider there are no tests, which pytest counts as a failure
+          if compgen -G 'providers/*/manifest.json' > /dev/null; then
+            uv run pytest
+          fi
+
+  providers:
+    name: List the providers
+    runs-on: ubuntu-latest
+    outputs:
+      folders: ${{ steps.list.outputs.folders }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: list
+        run: |
+          shopt -s nullglob
+          manifests=(providers/*/manifest.json)
+          folders=$(printf '%s\n' "${manifests[@]%/manifest.json}" | jq -Rcn '[inputs | select(. != "")]')
+          echo "folders=$folders" >> "$GITHUB_OUTPUT"
 
   # the checks every release gets in the catalog: the manifest, the requirements against a
   # channel and loading the provider in the server image of that channel
   catalog:
     name: Catalog checks
+    needs: providers
+    if: needs.providers.outputs.folders != '[]'
     strategy:
       fail-fast: false
       matrix:
-        folder:
-          - providers/qqmusic
+        folder: ${{ fromJSON(needs.providers.outputs.folders) }}
     uses: music-assistant/community-catalog/.github/workflows/check-provider.yml@main
     with:
       folder: ${{ matrix.folder }}

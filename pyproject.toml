@@ -29,9 +29,7 @@ sendspin = [
   "soxr==1.1.0",
 ]
 # the requirements in the manifest.json of each provider, for the tests and the type check
-providers = [
-  "qqmusic-api-python==0.8.2",
-]
+providers = []
 
 [tool.uv]
 # the provider is loaded by the server from its folder, never installed as a package
